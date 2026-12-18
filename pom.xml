@@ -32,7 +32,7 @@
         <junit-jupiter.version>6.1.3</junit-jupiter.version>
         <awaitility.version>4.4.0</awaitility.version>
         <mockito-junit-jupiter.version>5.25.0</mockito-junit-jupiter.version>
-        <jaxb-impl.version>4.0.9</jaxb-impl.version>
+        <jaxb-impl.version>4.0.10</jaxb-impl.version>
     </properties>
 
     <dependencies>
